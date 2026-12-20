@@ -1,0 +1,21 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated data
+runs/
+*.db
+*.db-wal
+*.db-shm
+*.zip
+
+# IDE
+.idea/
+.vscode/
